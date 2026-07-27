@@ -1,0 +1,8 @@
+                      try {
+                        const newInst = await instrumentService.create(projectId, 'New Instrument', '', [], { defaultLanguage: 'en', showProgressIndicator: true });
+                        setInstruments([newInst, ...instruments]);
+                        onOpenInstrument(newInst.id);
+                      } catch (err: any) {
+                        console.error('Failed to create instrument:', err);
+                        alert(err.message || 'Failed to create instrument.');
+                      }

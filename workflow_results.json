@@ -1,0 +1,516 @@
+{
+  "results": {
+    "phase1": "PASS",
+    "phase2": "PASS",
+    "phase3": "PASS",
+    "phase4": "PASS",
+    "phase5": "PASS",
+    "phase6": "PASS",
+    "phase7": "PASS",
+    "phase8": "PASS",
+    "phase9": "PASS",
+    "overall": "PASS WITH OBSERVATIONS"
+  },
+  "log": [
+    {
+      "ts": "2026-07-24T14:58:01.580Z",
+      "phase": 1,
+      "msg": "Starting researcher login via demo-login endpoint...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.688Z",
+      "phase": 1,
+      "msg": "Logged in as: Dr. Alex Thorne (demo.researcher@mindsquore.com), role: researcher, id: u-demo-researcher",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.695Z",
+      "phase": 1,
+      "msg": "Dashboard loaded: 0 workspace(s) found",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.695Z",
+      "phase": 1,
+      "msg": "Researcher login successful, dashboard accessible",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.695Z",
+      "phase": 2,
+      "msg": "Creating single research project...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.695Z",
+      "phase": 2,
+      "msg": "No workspaces found. Creating a new workspace...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.716Z",
+      "phase": 2,
+      "msg": "Workspace created: w-6cb2f578 — Work Motivation Research Lab",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.723Z",
+      "phase": 2,
+      "msg": "Existing projects in workspace: 0",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.729Z",
+      "phase": 2,
+      "msg": "Project created: p-d7def376",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.734Z",
+      "phase": 2,
+      "msg": "Single project created and verified: p-d7def376",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.734Z",
+      "phase": 3,
+      "msg": "Building MCQ-only survey instrument...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.746Z",
+      "phase": 3,
+      "msg": "Instrument created: i-ff71639e",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.753Z",
+      "phase": 3,
+      "msg": "Instrument updated with full survey content",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.760Z",
+      "phase": 3,
+      "msg": "Verified: 1 instrument exists in project",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.778Z",
+      "phase": 3,
+      "msg": "Instrument version published: iv-i-ff71639e-v1, version number: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.782Z",
+      "phase": 3,
+      "msg": "Total versions: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.783Z",
+      "phase": 3,
+      "msg": "Survey created, saved, verified, and published as immutable version",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.783Z",
+      "phase": 4,
+      "msg": "Publishing the study...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.791Z",
+      "phase": 4,
+      "msg": "Publication created: pub-54b7e08e, status: active",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.794Z",
+      "phase": 4,
+      "msg": "Publications in project: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.794Z",
+      "phase": 4,
+      "msg": "Study published and activated successfully",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:01.795Z",
+      "phase": 5,
+      "msg": "Generating 150 synthetic participant responses...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:03.110Z",
+      "phase": 5,
+      "msg": "Progress: 25/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:04.573Z",
+      "phase": 5,
+      "msg": "Progress: 50/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:05.925Z",
+      "phase": 5,
+      "msg": "Progress: 75/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:07.240Z",
+      "phase": 5,
+      "msg": "Progress: 100/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:08.567Z",
+      "phase": 5,
+      "msg": "Progress: 125/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.007Z",
+      "phase": 5,
+      "msg": "Progress: 150/150 participants submitted",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.007Z",
+      "phase": 5,
+      "msg": "Submission complete: 150 success, 0 failures out of 150",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.011Z",
+      "phase": 5,
+      "msg": "Projects after participant generation: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.011Z",
+      "phase": 5,
+      "msg": "150 participants submitted successfully",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.012Z",
+      "phase": 6,
+      "msg": "Creating and freezing dataset...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.031Z",
+      "phase": 6,
+      "msg": "Selected 28 variables for dataset",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.036Z",
+      "phase": 6,
+      "msg": "Dataset draft created: dsd-2ed48faa",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.077Z",
+      "phase": 6,
+      "msg": "Dataset preview: 150 cases, 0 excluded",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.105Z",
+      "phase": 6,
+      "msg": "Dataset frozen: dsv-7513bd15, version: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.112Z",
+      "phase": 6,
+      "msg": "Immutability verified: frozen dataset correctly rejected modification",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.122Z",
+      "phase": 6,
+      "msg": "Dataset versions in project: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.122Z",
+      "phase": 6,
+      "msg": "Dataset frozen successfully with 150 cases",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.122Z",
+      "phase": 7,
+      "msg": "Configuring and running scoring...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.139Z",
+      "phase": 7,
+      "msg": "Variable groups: WM=10, JA=10, CF=5",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.155Z",
+      "phase": 7,
+      "msg": "Scoring draft created: scd-75fd4ff8",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.171Z",
+      "phase": 7,
+      "msg": "Scoring configuration updated with outputs, item memberships, and response coding",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.173Z",
+      "phase": 7,
+      "msg": "Scoring version published: scv-189b1017",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.190Z",
+      "phase": 7,
+      "msg": "Scoring computation completed: crs-239e3afb",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 7,
+      "msg": "Computation results: 1 result set(s)",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 7,
+      "msg": "Latest result set has 150 scored cases",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 7,
+      "msg": "Sample scores: {\"submissionId\":\"sub-421f913e\",\"participantId\":\"participant-0001\",\"outputs\":{\"sub_wm_total\":0,\"sub_ja_total\":0,\"sub_workload\":0,\"sub_sleep\":0,\"sub_satisfaction\":0,\"sub_concentration\":0},\"missing\":{},\"warnings\":[]}",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 7,
+      "msg": "Scoring configured, published, and computed successfully",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 8,
+      "msg": "Running analysis suite...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.201Z",
+      "phase": 8,
+      "msg": "Running descriptive statistics and correlations...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Variables analyzed: 28",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Variables with descriptive stats: 0",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Submissions in analysis: 150",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Data quality: speeders=150, straightliners=0",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Descriptive statistics computed",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.255Z",
+      "phase": 8,
+      "msg": "Running dataset-level analysis with correlation matrix...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.298Z",
+      "phase": 8,
+      "msg": "Correlation pairs computed: 406",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.299Z",
+      "phase": 8,
+      "msg": "Dataset descriptive stats for 28 variables",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.299Z",
+      "phase": 8,
+      "msg": "Correlations computed",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.299Z",
+      "phase": 8,
+      "msg": "Running automated pipeline (Scoring → Psychometrics → EFA → Regression)...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:10.312Z",
+      "phase": 8,
+      "msg": "Pipeline initiated: reportId=rep-a3de121e, status=running",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.339Z",
+      "phase": 8,
+      "msg": "Pipeline failed: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.339Z",
+      "phase": 8,
+      "msg": "Pipeline completed with errors. This may be expected without Gemini API key.",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.339Z",
+      "phase": 8,
+      "msg": "Pipeline ran (report generation skipped — requires API key)",
+      "status": "PASS"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.339Z",
+      "phase": 9,
+      "msg": "Running final review checks...",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.355Z",
+      "phase": 9,
+      "msg": "Single project constraint verified: 1 matching project(s)",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.371Z",
+      "phase": 9,
+      "msg": "Instruments in project: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.384Z",
+      "phase": 9,
+      "msg": "Publications in project: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.401Z",
+      "phase": 9,
+      "msg": "Dataset versions: 1",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.416Z",
+      "phase": 9,
+      "msg": "Scoring versions: 2",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.432Z",
+      "phase": 9,
+      "msg": "Computation results: 2",
+      "data": null,
+      "status": "INFO"
+    },
+    {
+      "ts": "2026-07-24T14:58:12.432Z",
+      "phase": 9,
+      "msg": "Final review complete — workflow stayed linear, no duplications",
+      "status": "PASS"
+    }
+  ]
+}

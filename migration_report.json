@@ -1,0 +1,211 @@
+{
+  "startedAt": "2026-07-20T19:14:16.118Z",
+  "totalTablesChecked": 34,
+  "tables": {
+    "users": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 1651,
+      "verifyDurationMs": 179
+    },
+    "workspaces": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 380,
+      "verifyDurationMs": 531
+    },
+    "workspace_memberships": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 359,
+      "verifyDurationMs": 885
+    },
+    "research_projects": {
+      "sqliteCount": 5,
+      "pgInserted": 5,
+      "copyDurationMs": 1090,
+      "verifyDurationMs": 532
+    },
+    "project_memberships": {
+      "sqliteCount": 5,
+      "pgInserted": 5,
+      "copyDurationMs": 1070,
+      "verifyDurationMs": 884
+    },
+    "research_instruments": {
+      "sqliteCount": 5,
+      "pgInserted": 5,
+      "copyDurationMs": 1078,
+      "verifyDurationMs": 540
+    },
+    "instrument_versions": {
+      "sqliteCount": 5,
+      "pgInserted": 5,
+      "copyDurationMs": 1078,
+      "verifyDurationMs": 535
+    },
+    "research_publications": {
+      "sqliteCount": 5,
+      "pgInserted": 5,
+      "copyDurationMs": 1075,
+      "verifyDurationMs": 1236
+    },
+    "published_research_papers": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 179,
+      "verifyDurationMs": 176
+    },
+    "participant_sessions": {
+      "sqliteCount": 222,
+      "pgInserted": 222,
+      "copyDurationMs": 39988,
+      "verifyDurationMs": 980
+    },
+    "participant_responses": {
+      "sqliteCount": 1152,
+      "pgInserted": 1152,
+      "copyDurationMs": 207686,
+      "verifyDurationMs": 840
+    },
+    "raw_submissions": {
+      "sqliteCount": 222,
+      "pgInserted": 222,
+      "copyDurationMs": 40243,
+      "verifyDurationMs": 1362
+    },
+    "response_amendments": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 357
+    },
+    "research_audit_events": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 182,
+      "verifyDurationMs": 357
+    },
+    "dataset_drafts": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 357
+    },
+    "dataset_versions": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 192,
+      "verifyDurationMs": 357
+    },
+    "scoring_configuration_drafts": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 361,
+      "verifyDurationMs": 892
+    },
+    "scoring_configuration_versions": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 363,
+      "verifyDurationMs": 892
+    },
+    "computation_result_sets": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 715
+    },
+    "analysis_configuration_drafts": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 536
+    },
+    "analysis_configuration_versions": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 536
+    },
+    "analysis_result_sets": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 180,
+      "verifyDurationMs": 715
+    },
+    "model_configuration_drafts": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 536
+    },
+    "model_configuration_versions": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 182,
+      "verifyDurationMs": 536
+    },
+    "model_result_sets": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 183,
+      "verifyDurationMs": 716
+    },
+    "psychometric_configuration_drafts": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 180,
+      "verifyDurationMs": 536
+    },
+    "psychometric_configuration_versions": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 182,
+      "verifyDurationMs": 536
+    },
+    "psychometric_result_sets": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 717
+    },
+    "efa_configuration_drafts": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 181,
+      "verifyDurationMs": 536
+    },
+    "efa_configuration_versions": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 183,
+      "verifyDurationMs": 536
+    },
+    "efa_result_sets": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 182,
+      "verifyDurationMs": 729
+    },
+    "pipeline_logs": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 184,
+      "verifyDurationMs": 546
+    },
+    "ai_study_reports": {
+      "sqliteCount": 0,
+      "pgInserted": 0,
+      "copyDurationMs": 186,
+      "verifyDurationMs": 182
+    },
+    "test_exec_table": {
+      "sqliteCount": 1,
+      "pgInserted": 1,
+      "copyDurationMs": 367,
+      "verifyDurationMs": 182
+    }
+  },
+  "endedAt": "2026-07-20T19:19:37.253Z"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MindSqore",
+  "description": "An elegant, fully-featured, and highly responsive psychological well-being assessment hub and builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

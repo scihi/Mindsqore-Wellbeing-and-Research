@@ -1,0 +1,8 @@
+{
+  "firestore": {
+    "databaseId": "ai-studio-mindsqore-5e23bcf9-b8a7-4c66-831e-2858f2cefe28",
+    "rules": "firestore.rules",
+    "edition": "ENTERPRISE",
+    "dataAccessMode": "FIRESTORE_NATIVE"
+  }
+}
