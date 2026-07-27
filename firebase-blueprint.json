@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "User": {
+      "collectionName": "users",
+      "description": "User profiles, roles, and settings",
+      "fields": {
+        "email": { "type": "string", "required": true },
+        "username": { "type": "string", "required": true },
+        "name": { "type": "string", "required": false },
+        "role": { "type": "string", "required": true },
+        "verified": { "type": "boolean", "required": false },
+        "portals": { "type": "array", "itemsType": "string", "required": false },
+        "researcherProfile": { "type": "object", "required": false },
+        "createdAt": { "type": "timestamp", "required": true },
+        "updatedAt": { "type": "timestamp", "required": false }
+      }
+    },
+    "UserActivity": {
+      "collectionName": "user_activities",
+      "description": "Persistent record of user profile changes, test logs, and platform interactions",
+      "fields": {
+        "userId": { "type": "string", "required": true },
+        "type": { "type": "string", "required": true },
+        "title": { "type": "string", "required": true },
+        "description": { "type": "string", "required": false },
+        "metadata": { "type": "object", "required": false },
+        "timestamp": { "type": "timestamp", "required": true }
+      }
+    },
+    "Workspace": {
+      "collectionName": "workspaces",
+      "description": "Research workspaces and collaborative labs",
+      "fields": {
+        "name": { "type": "string", "required": true },
+        "description": { "type": "string", "required": false },
+        "ownerId": { "type": "string", "required": true },
+        "status": { "type": "string", "required": true },
+        "createdAt": { "type": "timestamp", "required": true }
+      }
+    },
+    "Response": {
+      "collectionName": "responses",
+      "description": "Assessment and survey responses",
+      "fields": {
+        "userId": { "type": "string", "required": true },
+        "instrumentId": { "type": "string", "required": true },
+        "score": { "type": "number", "required": false },
+        "answers": { "type": "object", "required": true },
+        "createdAt": { "type": "timestamp", "required": true }
+      }
+    }
+  }
+}
