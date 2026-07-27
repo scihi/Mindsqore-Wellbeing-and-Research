@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if isOwner(userId) || (isAuthenticated() && request.auth.token.admin == true);
+    }
+
+    match /user_activities/{activityId} {
+      allow read: if isAuthenticated() && (resource == null || resource.data.userId == request.auth.uid);
+      allow create: if isAuthenticated() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
+    }
+
+    match /workspaces/{workspaceId} {
+      allow read, write: if isAuthenticated() && (
+        (resource == null && (request.resource.data.ownerId == request.auth.uid || request.resource.data.owner_id == request.auth.uid)) ||
+        (resource != null && (resource.data.ownerId == request.auth.uid || resource.data.owner_id == request.auth.uid || (resource.data.members != null && request.auth.uid in resource.data.members)))
+      );
+    }
+
+    match /responses/{responseId} {
+      allow read, write: if isAuthenticated() && (
+        (resource == null && request.resource.data.userId == request.auth.uid) ||
+        (resource != null && resource.data.userId == request.auth.uid)
+      );
+    }
+  }
+}
